@@ -21,3 +21,5 @@ This repository contains the first safe local prototype:
 ## Important
 
 This is only the first local prototype. The hosted dashboard and secure relay are not connected yet. Do not put API keys, passwords, or private tokens in this repository. Never run a script you have not inspected.
+
+<!-- Trigger a fresh GitHub Pages deployment. -->
