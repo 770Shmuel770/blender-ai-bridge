@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Blender AI Bridge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span><span><b>BLENDER AI BRIDGE</b><small>הגשר בין ChatGPT ל־Blender</small></span></a>
+    <span class="version">גרסת בטא · 0.1</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> סביבת עבודה ליצירה בתלת־ממד</div>
+      <h1>הרעיונות שלך.<br><em>היצירה ב־Blender.</em></h1>
+      <p>מכינים פעולות, בודקים אותן ומעבירים אותן ל־Blender בצורה מסודרת ובטוחה.</p>
+      <div class="hero-actions"><a class="primary" href="#workspace">פתיחת סביבת העבודה <span>←</span></a><a class="secondary" href="#how">איך זה עובד?</a></div>
+    </section>
+    <section class="workspace" id="workspace">
+      <div class="section-head"><div><span class="eyebrow">WORKSPACE</span><h2>סביבת העבודה</h2></div><div class="status"><i></i><span>ממתין לחיבור Blender</span></div></div>
+      <div class="grid">
+        <article class="panel command-panel">
+          <div class="panel-title"><span class="number">01</span><div><h3>מה ניצור היום?</h3><p>תאר את הפעולה שתרצה להכין</p></div></div>
+          <textarea id="request" placeholder="לדוגמה: צור שולחן עץ פשוט במרכז הסצנה..."></textarea>
+          <button id="prepare" class="primary full">הכן בקשת יצירה <span>←</span></button>
+          <p class="hint" id="feedback">בשלב זה האתר מכין בקשה בלבד. החיבור האוטומטי יתווסף בהמשך.</p>
+        </article>
+        <article class="panel connection-panel">
+          <div class="panel-title"><span class="number">02</span><div><h3>מצב החיבור</h3><p>בדיקת סביבת Blender המקומית</p></div></div>
+          <div class="connection-visual"><div class="orbit"><div class="core">B</div><span class="orbit-dot"></span></div></div>
+          <div class="connection-state"><span class="state-dot"></span><b>עדיין לא מחובר</b></div>
+          <p class="hint">התוסף מותקן, אבל שרת התקשורת עדיין לא הוגדר.</p>
+        </article>
+      </div>
+      <article class="panel next-panel">
+        <div class="panel-title"><span class="number">03</span><div><h3>השלב הבא</h3><p>נחבר את האתר לתוסף בצורה מאובטחת</p></div></div>
+        <div class="steps"><div class="step active"><span>✓</span><b>התקנת תוסף Blender</b><small>הושלם</small></div><div class="step active"><span>✓</span><b>יצירת אתר בסיסי</b><small>הושלם</small></div><div class="step"><span>3</span><b>הקמת שרת תקשורת</b><small>בבנייה</small></div><div class="step"><span>4</span><b>חיבור חי ל־Blender</b><small>בהמשך</small></div></div>
+      </article>
+    </section>
+    <section class="how" id="how"><span class="eyebrow">HOW IT WORKS</span><h2>מתקדמים צעד אחר צעד</h2><div class="how-grid"><div><b>01 / מתארים</b><p>כותבים מה רוצים ליצור או לשנות בסצנה.</p></div><div><b>02 / בודקים</b><p>בודקים את הפעולה לפני שמעבירים אותה ל־Blender.</p></div><div><b>03 / יוצרים</b><p>לאחר חיבור מלא, נוכל להעביר פעולות ל־Blender באישור שלך.</p></div></div></section>
+  </main>
+  <footer><span>BLENDER AI BRIDGE</span><span>נבנה בהדרגה · כל פעולה דורשת בדיקה ואישור</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
