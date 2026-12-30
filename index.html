@@ -21,24 +21,24 @@
       <div class="hero-actions"><a class="primary" href="#workspace">פתיחת סביבת העבודה <span>←</span></a><a class="secondary" href="#how">איך זה עובד?</a></div>
     </section>
     <section class="workspace" id="workspace">
-      <div class="section-head"><div><span class="eyebrow">WORKSPACE</span><h2>סביבת העבודה</h2></div><div class="status"><i></i><span>ממתין לחיבור Blender</span></div></div>
+      <div class="section-head"><div><span class="eyebrow">WORKSPACE</span><h2>סביבת העבודה</h2></div><div class="status"><i id="connectionDot"></i><span id="connectionText">בודק חיבור מקומי...</span></div></div>
       <div class="grid">
         <article class="panel command-panel">
           <div class="panel-title"><span class="number">01</span><div><h3>מה ניצור היום?</h3><p>תאר את הפעולה שתרצה להכין</p></div></div>
           <textarea id="request" placeholder="לדוגמה: צור שולחן עץ פשוט במרכז הסצנה..."></textarea>
-          <button id="prepare" class="primary full">הכן בקשת יצירה <span>←</span></button>
-          <p class="hint" id="feedback">בשלב זה האתר מכין בקשה בלבד. החיבור האוטומטי יתווסף בהמשך.</p>
+          <button id="prepare" class="primary full">שלח בקשה למחשב <span>←</span></button><button id="checkConnection" class="secondary full" type="button">בדיקת חיבור</button>
+          <p class="hint" id="feedback">הפעל את השרת המקומי במחשב כדי לשלוח אליו בקשות.</p>
         </article>
         <article class="panel connection-panel">
           <div class="panel-title"><span class="number">02</span><div><h3>מצב החיבור</h3><p>בדיקת סביבת Blender המקומית</p></div></div>
           <div class="connection-visual"><div class="orbit"><div class="core">B</div><span class="orbit-dot"></span></div></div>
           <div class="connection-state"><span class="state-dot"></span><b>עדיין לא מחובר</b></div>
-          <p class="hint">התוסף מותקן, אבל שרת התקשורת עדיין לא הוגדר.</p>
+          <p class="hint">החיבור מתבצע דרך שרת Python מקומי במחשב שלך.</p>
         </article>
       </div>
       <article class="panel next-panel">
         <div class="panel-title"><span class="number">03</span><div><h3>השלב הבא</h3><p>נחבר את האתר לתוסף בצורה מאובטחת</p></div></div>
-        <div class="steps"><div class="step active"><span>✓</span><b>התקנת תוסף Blender</b><small>הושלם</small></div><div class="step active"><span>✓</span><b>יצירת אתר בסיסי</b><small>הושלם</small></div><div class="step"><span>3</span><b>הקמת שרת תקשורת</b><small>בבנייה</small></div><div class="step"><span>4</span><b>חיבור חי ל־Blender</b><small>בהמשך</small></div></div>
+        <div class="steps"><div class="step active"><span>✓</span><b>התקנת תוסף Blender</b><small>הושלם</small></div><div class="step active"><span>✓</span><b>יצירת אתר בסיסי</b><small>הושלם</small></div><div class="step"><span>3</span><b>הקמת שרת תקשורת מקומי</b><small>גרסה ראשונה</small></div><div class="step"><span>4</span><b>חיבור ישיר לתוסף Blender</b><small>השלב הבא</small></div></div>
       </article>
     </section>
     <section class="how" id="how"><span class="eyebrow">HOW IT WORKS</span><h2>מתקדמים צעד אחר צעד</h2><div class="how-grid"><div><b>01 / מתארים</b><p>כותבים מה רוצים ליצור או לשנות בסצנה.</p></div><div><b>02 / בודקים</b><p>בודקים את הפעולה לפני שמעבירים אותה ל־Blender.</p></div><div><b>03 / יוצרים</b><p>לאחר חיבור מלא, נוכל להעביר פעולות ל־Blender באישור שלך.</p></div></div></section>
